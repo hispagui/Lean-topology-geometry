@@ -1,3 +1,13 @@
 lean_training.lean
 algebraic_geometry/test.lean
 
+.lake/
+
+.DS_Store
+Thumbs.db
+
+
+.vscode/
+.idea/
+*.swp
+*.swo
