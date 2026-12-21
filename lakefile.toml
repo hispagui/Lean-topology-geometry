@@ -17,3 +17,6 @@ roots = ["lean_training"]
 [[lean_lib]]
 name = "AlgebraicGeometry"
 globs = ["AlgebGeom.+"]
+[[lean_lib]]
+name = "AlgebraicTopology"
+globs = ["AlgebTop.+"]
