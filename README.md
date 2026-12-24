@@ -16,6 +16,8 @@ turn the mathematics I know on paper into proofs a machine can check.
 | `lean_training.lean` | First steps: tactics, basic structures, small lemmas |
 | `AlgebGeom/` | Exercises around algebraic geometry using Mathlib's definitions (rings, schemes, …) |
 | `AlgebTop/CoveringSpaces.lean` | The category of covering spaces of a space `X` and the fibre functor to `π₁(X, x)`-sets |
+| `AlgebTop/GaloisCorrespondence.lean` | Galois correspondence, fully faithful part: on connected coverings the fibre functor is fully faithful |
+| `AlgebTop/CoveringSpacesTest.lean` | Examples (the covering `ℝ → S¹`) to play with |
 | `PR_mathlib/` | Some places where I tried making the repos better |
 
 
