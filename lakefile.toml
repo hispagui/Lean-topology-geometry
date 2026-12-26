@@ -7,8 +7,7 @@ autoImplicit = false
 
 [[require]]
 name = "mathlib"
-scope = "leanprover-community"
-rev = "master"
+path = "/Users/lorisdevos/Repos/mathlib"
 
 [[lean_lib]]
 name = "LeanTraining" 
@@ -17,3 +16,7 @@ roots = ["lean_training"]
 [[lean_lib]]
 name = "AlgebraicGeometry"
 globs = ["AlgebGeom.+"]
+
+[[lean_lib]]
+name = "AlgebraicTopology"
+globs = ["AlgebTop.+"]

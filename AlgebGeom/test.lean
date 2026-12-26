@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+import Mathlib.Algebra.Ring.Int.Defs
+import Mathlib.Algebra.Ring.Defs
+import Mathlib.Algebra.Group.Defs
+
 
 #eval 2+2
 
