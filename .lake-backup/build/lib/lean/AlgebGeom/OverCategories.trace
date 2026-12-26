@@ -1,0 +1,51 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["7412d522105e9f91.olean"],
+  "m": false,
+  "i": "c070fe69d840062b.ilean",
+  "c": "6bd43c5a9393fabd.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/packages/Cli/.lake/build/lib/lean:/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/packages/batteries/.lake/build/lib/lean:/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/packages/Qq/.lake/build/lib/lean:/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/packages/aesop/.lake/build/lib/lean:/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/packages/importGraph/.lake/build/lib/lean:/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/packages/plausible/.lake/build/lib/lean:/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/packages/mathlib/.lake/build/lib/lean:/Users/lorisdevos/Repos/Lean-topology-geometry/.lake/build/lib/lean /Users/lorisdevos/.elan/toolchains/leanprover--lean4---v4.38.0-rc2/bin/lean /Users/lorisdevos/Repos/Lean-topology-geometry/AlgebGeom/OverCategories.lean -o /Users/lorisdevos/Repos/Lean-topology-geometry/.lake/build/lib/lean/AlgebGeom/OverCategories.olean -i /Users/lorisdevos/Repos/Lean-topology-geometry/.lake/build/lib/lean/AlgebGeom/OverCategories.ilean -c /Users/lorisdevos/Repos/Lean-topology-geometry/.lake/build/ir/AlgebGeom/OverCategories.c --setup /Users/lorisdevos/Repos/Lean-topology-geometry/.lake/build/ir/AlgebGeom/OverCategories.setup.json --json",
+   "level": "trace"},
+  {"message":
+   "AlgebGeom/OverCategories.lean:46:0: @SliceEpi.epi_left_of_epi : ∀ {C : Type u_2} [inst : Category.{u_1, u_2} C] [HasBinaryProducts C] {X : C} {f g : Over X}\n  (k : f ⟶ g) [Epi k], Epi (Over.Hom.left k)",
+   "level": "info"},
+  {"message":
+   "AlgebGeom/OverCategories.lean:47:0: @SliceEpi.epi_iff_epi_left : ∀ {C : Type u_2} [inst : Category.{u_1, u_2} C] [HasBinaryProducts C] {X : C}\n  {f g : Over X} (k : f ⟶ g), Epi k ↔ Epi (Over.Hom.left k)",
+   "level": "info"},
+  {"message":
+   "AlgebGeom/OverCategories.lean:48:0: @SliceEpi.mono_right_of_mono : ∀ {C : Type u_2} [inst : Category.{u_1, u_2} C] [HasBinaryCoproducts C] {X : C}\n  {f g : Under X} (k : g ⟶ f) [Mono k], Mono (Under.Hom.right k)",
+   "level": "info"},
+  {"message":
+   "AlgebGeom/OverCategories.lean:49:0: @SliceEpi.mono_iff_mono_right : ∀ {C : Type u_2} [inst : Category.{u_1, u_2} C] [HasBinaryCoproducts C] {X : C}\n  {f g : Under X} (k : g ⟶ f), Mono k ↔ Mono (Under.Hom.right k)",
+   "level": "info"}],
+ "inputs":
+ [["deps",
+   [["«Lean-topology-geometry»/AlgebraicGeometry:extraDep", "3bbcb9642bf89ff6"],
+    ["imports",
+     [["Mathlib.CategoryTheory.Comma.Over.Pullback transitive imports (legacy)",
+       "04a4e1bfe9d4ec86"],
+      ["Mathlib.CategoryTheory.Comma.Over.Pullback:importAllArts",
+       "aaf14959d7a26c16"],
+      ["Mathlib.Tactic.Translate.ToDual transitive imports (legacy)",
+       "66d0b69268a8b2e3"],
+      ["Mathlib.Tactic.Translate.ToDual:importAllArts", "23a1a274b0e85e12"]]]]],
+  ["libs",
+   [["import dynlibs", "00000000000006bb"],
+    ["package external libraries", "00000000000006bb"],
+    ["module dynlibs", "00000000000006bb"],
+    ["module plugins", "00000000000006bb"]]],
+  ["Lean 4.38.0, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b",
+   "fe54d12486bd1c74"],
+  ["/Users/lorisdevos/Repos/Lean-topology-geometry/AlgebGeom/OverCategories.lean",
+   "b63f18d7ecd7ef78"],
+  ["options",
+   [["-Dpp.unicode.fun=true", "9b94070140457fab"],
+    ["-DautoImplicit=false", "4a85acb881fd49d0"]]],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: AlgebGeom.OverCategories", "95b3e89e30e90e17"],
+  ["Package.id?: (some Lean-topology-geometry)", "975644634c956d63"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "e5deb2ca1aba354d"}
