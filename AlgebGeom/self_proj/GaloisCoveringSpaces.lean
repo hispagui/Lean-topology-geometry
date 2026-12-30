@@ -44,12 +44,6 @@ namespace TopCat
 
 
 
-
-
-
-
-
-
 /-! ### Connected covering spaces -/
 
 variable (X : TopCat.{u})

@@ -7,7 +7,7 @@ public import Mathlib.CategoryTheory.ObjectProperty.FullSubcategory
 public import Mathlib.CategoryTheory.Action.Concrete
 
 /-!
-# The category of covering spaces and the fibre functor
+# The category of covering spaces, the fibre functor and the group of Deck transformations
 Let `X` be a topological space. We define the category `TopCat.CoveringSpace X` of covering
 spaces of `X`: it is the full subcategory of the slice category `Over X` (in `TopCat`) on the
 objects `p : E ⟶ X` such that `p` is a covering map. Morphisms of covering spaces are just
@@ -16,6 +16,7 @@ For every point `x : X`, the fibre `p ⁻¹' {x}` of a covering space carries a 
 fundamental group `π₁(X, x)` by monodromy (path lifting), see
 `IsCoveringMap.fundamentalGroupMulAction`. Morphisms of covering spaces commute with
 monodromy, so taking the fibre at `x` is a functor to `π₁(X, x)`-sets.
+The group of deck tranformation is the automorphism group `Aut` of covering spaces.
 ## Main definitions
 * `TopCat.isCoveringMap X`: the property of an object of `Over X` that its structure map is a
   covering map.
@@ -31,9 +32,6 @@ monodromy, so taking the fibre at `x` is a functor to `π₁(X, x)`-sets.
 * `TopCat.CoveringSpace.monodromyFunctor` is faithful.
 * If `X` is path-connected, `TopCat.CoveringSpace.fiberFunctor x` and
   `TopCat.CoveringSpace.fiberAction x` are faithful.
-## Future work
-When `X` is connected, locally path-connected and semilocally simply connected, `fiberAction x`
-is an equivalence of categories (the Galois correspondence for covering spaces).
 -/
 
 universe u
