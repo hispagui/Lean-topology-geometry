@@ -1,6 +1,6 @@
 module
 
-public import AlgebGeom.self_proj.CoveringSpaces
+public import CoveringSpaces.CoveringSpaces
 public import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-!

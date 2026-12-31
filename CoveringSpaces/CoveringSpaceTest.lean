@@ -1,6 +1,7 @@
 module
 
-import AlgebGeom.self_proj.GaloisCorrespondence
+public import CoveringSpaces.GaloisClassificationCovering
+public import CoveringSpaces.GaloisCoveringSpaces
 import Mathlib.Topology.Covering.AddCircle
 import Mathlib.Topology.Instances.ZMultiples
 import Mathlib.Topology.Instances.AddCircle.Real
@@ -71,28 +72,6 @@ variable (X : TopCat.{u})
 
 
 
-/- D = "Hom set" of all deck transformations (commuting) -/
-
-/-- The deck transformation group of a covering `E → X`:
-is the group of automorphisms -/
-abbrev Deck (E : CoveringSpace X) :
-  Type u :=
-  Aut E
-
-instance (E : CoveringSpace X) :
-  MulAction E.Deck E.total where
-  smul h e := h.asIso.hom.hom.left e
-  one_smul _ := rfl
-  mul_smul _ _ _ := rfl
-
-lemma Deck.smul_def {E : CoveringSpace X} (h : E.Deck) (e : E.total) :
-  h • e = h.asIso.hom.hom.left e :=
-    rfl
-
-@[simp]
-lemma Deck.proj_smul {E : CoveringSpace X} (h : E.Deck) (e : E.total) :
-  E.proj (h • e) = E.proj e :=
-    proj_hom_left_apply h.asIso.hom e
 
 
 

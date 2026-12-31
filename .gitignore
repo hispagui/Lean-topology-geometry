@@ -1,7 +1,7 @@
-lean_training.lean
 algebraic_geometry/test.lean
 
 .lake/
+.lake-backup/
 
 .DS_Store
 Thumbs.db

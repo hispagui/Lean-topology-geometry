@@ -1,6 +1,6 @@
 module
 
-public import AlgebGeom.self_proj.GaloisCoveringSpaces
+public import CoveringSpaces.GaloisCoveringSpaces
 
 /-!
 # The main classification of coverings (Theorem 1.2.19 of the thesis)

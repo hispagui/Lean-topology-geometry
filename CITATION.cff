@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Lean 4 sandbox: algebraic geometry, algebraic topology & category theory"
+authors:
+  - family-names: "De Vos"
+    given-names: "Loris"
+    website: "https://www.lorisdevos.com"
+repository-code: "https://github.com/hispagui/Lean-topology-geometry"
+license: Apache-2.0
+references:
+  - type: thesis
+    title: "Étale Fundamental Groups: a geometric and topological approach to fundamental groups in algebraic geometry"
+    authors:
+      - family-names: "De Vos"
+        given-names: "Loris"
+    thesis-type: "MSc thesis"
+    institution:
+      name: "Université libre de Bruxelles"
+    year: 2026
+    url: "https://arxiv.org/abs/2606.23906"
